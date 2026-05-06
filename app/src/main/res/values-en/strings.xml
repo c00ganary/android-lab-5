@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flight Search</string>
+    <string name="hint_enter_airport">Enter IATA code or airport name</string>
+    <string name="clear_search">Clear search</string>
+    <string name="toggle_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="depart">Depart</string>
+    <string name="arrive">Arrive</string>
+    <string name="favorites_title">Favorite Flights</string>
+    <string name="no_favorites">No favorite flights yet</string>
+    <string name="loading">Loading…</string>
+    <string name="flights_from">Flights from %1$s</string>
+</resources>
